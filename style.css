@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h2, h3 {
+  text-align: center;
+}
+.options {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+}
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #007bff;
+  color: #fff;
+  font-size: 14px;
+}
+button.active {
+  background: #28a745;
+}
+#message {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 16px;
+}
+.success {
+  color: #155724;
+  background: #d4edda;
+  padding: 15px;
+  border-radius: 5px;
+}

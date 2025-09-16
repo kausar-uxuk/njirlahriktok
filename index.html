@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recharge Coins</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Recharge Coins</h2>
+
+    <!-- Username Input -->
+    <input type="text" id="username" placeholder="Enter Username" />
+
+    <!-- Coin Selection -->
+    <h3>Select Coins</h3>
+    <div class="options">
+      <button class="coin" data-coins="100">100 Coins</button>
+      <button class="coin" data-coins="500">500 Coins</button>
+      <button class="coin" data-coins="1000">1000 Coins</button>
+    </div>
+
+    <!-- Payment Method -->
+    <h3>Select Payment Method</h3>
+    <div class="options">
+      <button class="method" data-method="Visa">Visa</button>
+      <button class="method" data-method="MasterCard">MasterCard</button>
+      <button class="method" data-method="EasyPaisa">EasyPaisa</button>
+    </div>
+
+    <!-- Recharge Button -->
+    <button id="rechargeBtn">Recharge</button>
+
+    <!-- Message Area -->
+    <div id="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
